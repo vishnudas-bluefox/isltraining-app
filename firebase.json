@@ -1,0 +1,6 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {"platforms":{"android":{"default":{"projectId":"videocall-4f6d9","appId":"1:1080176580087:android:b82d6b533f4dff90594af2","fileOutput":"android/app/google-services.json"}},"ios":{"default":{"projectId":"videocall-4f6d9","appId":"1:1080176580087:ios:bdb00806ef39e7e7594af2","uploadDebugSymbols":false,"fileOutput":"ios/Runner/GoogleService-Info.plist"}},"macos":{"default":{"projectId":"videocall-4f6d9","appId":"1:1080176580087:ios:bdb00806ef39e7e7594af2","uploadDebugSymbols":false,"fileOutput":"macos/Runner/GoogleService-Info.plist"}}}}
+}
